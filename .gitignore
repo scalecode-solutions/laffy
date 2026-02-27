@@ -1,0 +1,5 @@
+/target
+.DS_Store
+docs/apple/binaries/
+docs/apple/swiftinterface/
+docs/taffy/

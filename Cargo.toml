@@ -1,0 +1,17 @@
+[package]
+name = "laffy"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "A mobile-first, incremental UI layout engine for Rust"
+license = "MIT"
+keywords = ["layout", "ui", "flexbox", "mobile", "incremental"]
+categories = ["gui"]
+
+# Zero external dependencies — pure Rust, no alloc tricks needed.
+
+[dev-dependencies]
+
+[profile.release]
+lto = true
+panic = "abort"
